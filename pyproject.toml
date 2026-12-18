@@ -1,7 +1,7 @@
 [project]
 name = "catrapult"
 version = "0.1.0"
-description = "Add your description here"
+description = "Catrap: Reinforcement And Planning Under Language-guided Tactics"
 readme = "README.md"
 authors = [
     { name = "Mario Cosenza", email = "61911701+mariocosenza@users.noreply.github.com" }
