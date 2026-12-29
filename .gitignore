@@ -1,0 +1,3 @@
+runs/
+*.duckdb
+*.duckdb.wal
